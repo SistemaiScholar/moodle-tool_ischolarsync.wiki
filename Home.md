@@ -101,13 +101,13 @@ If you don't know which time zone is most appropriate, go to the time zone setti
 
 Before you start, make sure you meet the following requirements:
 
-* You must have the Moodle installed on a server accessible from the Internet.
+* You must have the Moodle installed on a server accessible from the Internet. Must be version 2.5 or later. Version 3.11 is recommended. 
 * You must have administrative access to the Moodle site referred to in the previous item.
 * You must have access to an iScholar system and permission to manage tokens and to change the time zone setting.
 
 First you will need to install the `iScholar <> Moodle Synchronization` plugin on your Moodle site proceeding as follows:
 
-* Download the `iScholar <> Moodle Synchronization` plugin by clicking [here](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/raw/main/dist/tool_ischolarsync-latest.zip). Save the file to an easily accessible folder on your computer.
+* Download the `iScholar <> Moodle Synchronization` plugin by clicking [here](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/raw/main/dist/tool_ischolarsync-latest.zip). Save the file to an easily accessible folder on your computer. You may also search for and download the plugin through the Moodle plugins directory through the link <https://moodle.org/plugins/index.php>.
 
 * Go to your Moodle website and login using an administrator account.
 
