@@ -29,7 +29,7 @@ The manual synchronization can be accessed as follows (the screenshots are in po
 * Go to the `Administração` » `Integrações` menu.<br/>
 ![img-01](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/01.png)
  
-* Select the Moodle sincronização option.<br/>
+* Select the `Moodle sincronização` option.<br/>
 ![img-02](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/02.png)
 
 * A window will open. Click the arrow on the integration menu then click on `Sincronização de dados` option.<br/>
@@ -38,7 +38,8 @@ The manual synchronization can be accessed as follows (the screenshots are in po
 * Click the `Professores ativos` or `Alunos ativos` buttons (in the section `Sincronização manual`) to execute the manual synchronization.<br/>
 ![img-04](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/04.png)
 
-If enabled, the automatic synchronization (section `Sincronização automática`) runs automatically when performing miscellaneous tasks in iScholar. To enable or disable it, access the integration synchronization page through the steps specified in the previous paragraph.
+If enabled, the automatic synchronization (section `Sincronização automática`) runs automatically when performing miscellaneous tasks in iScholar. To enable or disable it, access the integration synchronization page through the steps specified in the previous paragraph.<br/>
+![img-05](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/05.png)
 
 Once activated, a automatic synchronization will be performed in the following situations:
 
@@ -61,40 +62,40 @@ Note that automatic synchronization is performed asynchronously. Therefore, the 
 
 As we saw earlier, your iScholar system will send Moodle date and time information about the teacher and student enrollments. In order to maintain the consistency of these data in both systems it is necessary that both iScholar and Moodle use the same time zone. 
 
-Since your iScholar is already automatically set to the appropriate time zone for the various financial and administrative tasks, we recommend changing, if necessary, only Moodle's time zones. 
+Since your iScholar is automatically set to the appropriate time zone for the various financial and administrative tasks, we recommend changing, if necessary, only Moodle's time zones. 
 
 In Moodle there are two timezone settings: the system default zone and the logged-in user zone. To change Moodle's default timezone follow these steps: 
 
-* Log in to Moodle as administrator. click on `Site administration` menu then click on `Site administration` tab.<br/>
-![img-05](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/05.png)
-
-* Search for the `Location` section then click on `Location settings` option.<br/>
+* Log in to Moodle as administrator. Click on `Site administration` menu then click on `Site administration` tab.<br/>
 ![img-06](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/06.png)
 
-* Select the appropriate time zone option for your region then click on `Save changes` at the page end.<br/>
+* Search for the `Location` section then click on `Location settings` option.<br/>
 ![img-07](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/07.png)
 
-Follow next steps to change the logged user's timezone:
+* Select the appropriate time zone option for your region then click on `Save changes` at the page end.<br/>
+![img-08](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/08.png)
+
+Follow the next steps to change the logged user's timezone:
 
 * Click the arrow next to the user's image in the window upper-right corner and select the `Profile` option.<br/>
-![img-08](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/08.png)
+![img-09](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/09.png)
  
 * In the user profile page, click on the `Edit profile` link.<br/>
-![img-09](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/09.png)
+![img-10](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/10.png)
 
 * In the user's general settings, look for the `Timezone` option and change it to the appropriate time zone for your region then click the `Update profile` button at the bottom of the page.<br/>
-![img-10](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/10.png)
+![img-11](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/11.png)
 
 If you don't know which time zone is most appropriate, go to the time zone settings page in your iScholar to see which option is currently in use. Proceed as follows to access the time zone settings in your iScholar:
 
 * Go to  `Administração` » `Configurações` menu.<br/>
-![img-11](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/11.png)
-
-* Click on the `Fuso horário` button.<br/>
 ![img-12](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/12.png)
 
-* Check the time zone option currently in use and, if necessary, select the most appropriate option for your region then click on the `Salvar` button.<br/>
+* Click on the `Fuso horário` button.<br/>
 ![img-13](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/13.png)
+
+* Check the time zone option currently in use and, if necessary, select the most appropriate option for your region then click on the `Salvar` button.<br/>
+![img-14](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/14.png)
 
 ## Activating the integration
 
@@ -110,50 +111,51 @@ First you will need to install the `iScholar <> Moodle Synchronization` plugin o
 
 * Go to your Moodle website and login using an administrator account.
 
-* Click on Site administration in the left column menu.
+* Click on `Site administration` in the left column menu.
 
-* Click on the Plugins tab then Click on the Install plugins link.<br/>
-![img-14](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/14.png)
-
-* Drag and drop the file you downloaded in the previous step to the indicated area in the figure below and click on the `Install plugin from the ZIP file` button.<br/>
+* Click on the `Plugins` tab then click on the `Install plugins` link.<br/>
 ![img-15](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/15.png)
 
-* Click on the Continue button.<br/>
+* Drag and drop the file you downloaded in the previous step to the indicated area in the figure below and click on the `Install plugin from the ZIP file` button.<br/>
 ![img-16](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/16.png)
+
+* Click on the `Continue` button.<br/>
+![img-17](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/17.png)
 
 * If a screen for the plugin’s information or verification appears, just click the `Continue` button at the bottom of the page.
 
 Now that you've installed the plugin, you need to configure it to establish a connection between the iScholar and Moodle systems. To do this, follow the steps below:
 
-* Go to your iScholar system and go to the `Configurações` » `Administração` menu.<br/>
-![img-17](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/17.png)
-
-* Click on the Gerenciar tokens button.<br/>
+* Go to your iScholar system and go to the `Administração` » `Configurações` menu.<br/>
 ![img-18](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/18.png)
 
-* The `Gerenciamento de tokens` page will opens. Click on the `+ cadastrar` button if there is no valid token to the `Sincronização iScholar <> Moodle` service.<br/>
+* Click on the `Gerenciar tokens` button.<br/>
 ![img-19](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/19.png)
 
-* To create a new token, select the `Sincronização iScholar <> Moodle` on `Integração` field and optionally set an expiration date for this token. Click on the `Salvar` button.<br/>
+* The `Gerenciamento de tokens` page will opens. Click on the `+ cadastrar` button if there is no valid token to the `Sincronização iScholar <> Moodle` in the list.<br/>
 ![img-20](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/20.png)
 
-* Once the token is generated, you will be redirected to the previous page. Click on the icon shown in the figure below to copy the token you created.<br/>
+* To create a new token, select the `Sincronização iScholar <> Moodle` on `Integração` field and optionally set an expiration date for this token. Click on the `Salvar` button.<br/>
 ![img-21](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/21.png)
 
-* Back to the Moodle, on the `Site administration` / `Plugins`. Click the `iScholar <> Moodle Synchronization` plugin link to access its settings.<br/>
+* Once the token is generated, you will be redirected to the previous page. Click on the icon shown in the figure below to copy the token you created.<br/>
 ![img-22](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/22.png)
 
-* In the plugin settings page that will open (see the figure below), check the `Enabled` option, paste the copied token into the text box of the `iScholar Token` field and click `Save changes`.<br/>
+* Back to the Moodle, on the `Site administration` / `Plugins`. Click the `iScholar <> Moodle Synchronization` plugin link to access its settings.<br/>
 ![img-23](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/23.png)
 
-Following the above procedure the plugin will automatically configure both Moodle and iScholar systems. To check the configuration status and ensure its correctness, simply access this plugin configuration page again. At the bottom of the page you should see something like the following figure:
+* In the plugin settings page that will open (see the figure below), check the `Enabled` option, paste the copied token into the text box of the `Token from iScholar` field and click `Save changes`.<br/>
+![img-24](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/24.png)
+
+By following the above procedure the plugin will automatically configure both Moodle and iScholar systems. To check the configuration status and ensure its correctness, simply access this plugin configuration page again. At the bottom of the page you should see something like the following figure:
+![img-25](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/25.png)
 
 If any of the items in the `Configuration status` has failed, click on the `Fix settings` button that will appear right below the last item. The plugin should automatically fix configuration-related failures. If the problem persists, verify that the token provided is valid, and if not, replace it with a valid token and click `Save changes`. If the fault is time zone related, set Moodle's time zones (both the default time zone and the user's time zone) to the same option used in your iScholar. 
 
 ## Disabling the integration
 
 To disable the `iScholar <> Moodle Synchronization` integration, go to the plugin settings page in Moodle and uncheck the `Enabled` option, as shown in the figure below then click the `Save changes` button. This procedure will disable the integration in both Moodle and iScholar.<br/>
-![img-24](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/24.png)
+![img-26](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/26.png)
 
 Note that this procedure will not uninstall the plugin but only disable it. To uninstall, go to `Site administration` / `Plugins` / `Plugins overview`, search for the plugin and click `Uninstall`. Remember to disable the plugin before uninstalling it.
 
@@ -166,29 +168,27 @@ Also note that, since Moodle allows for a free organization of courses and that 
 To map the iScholar subjects, proceed as described below in your iScholar:
 
 * Go to the `Coordenação` » `Grades curriculares` menu.<br/>
-![img-25](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/25.png)
-
-* Click on the edit icon of the chosen curriculum.<br/>
-![img-26](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/26.png)
-
-* For each subject in the curriculum that has a corresponding course in Moodle, click on the subject's edit icon, as shown in the figure below.<br/>
 ![img-27](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/27.png)
 
-* At the bottom of the editing form, select the `Curso Moodle` option corresponding to the subject and, optionally, the start and end dates on `Data de inicio` and `Data de encerramento` fields, respectively. Click on the `Salvar` button.<br/>
+* Click on the edit icon of the chosen curriculum.<br/>
 ![img-28](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/28.png)
+
+* For each subject in the curriculum that has a corresponding course in Moodle, click on the subject's edit icon, as shown in the figure below.<br/>
+![img-29](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/29.png)
+
+* At the bottom of the editing form, select the `Curso Moodle` option corresponding to the subject and, optionally, the start and end dates on `Data de inicio` and `Data de encerramento` fields, respectively. Click on the `Salvar` button.<br/>
+![img-30](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/30.png)
 
 ## Other settings
 
-Finally, there are two other optional configurations available: 
+Finally, there are two other optional configurations available in your iScholar: 
 
 * specify classes that should not be synchronized (in the class edit page).<br/>
-![img-28](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/28.png)
+![img-31](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/31.png)
 
 * suspend a student (in the student registration editing page).<br/>
-![img-29](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/29.png)
+![img-32](https://github.com/SistemaiScholar/moodle-tool_ischolarsync/blob/main/docs/32.png)
 
 Keep in mind that marking a class to not to sync with Moodle will have the effect of closing all class-related student and teacher enrollments for the corresponding Moodle courses. In addition, teachers and students affected by the change will have their accounts suspended in Moodle if they are not related to any other classes synchronized with Moodle. 
 
-Also note that suspending a student, via the student registration edit form, will have the effect of preventing that student's access to Moodle, but will keep their enrollments in the Moodle courses. While a student is suspended, their data will not be synced with Moodle.
-
-
+Also note that suspending a student through the student registration edit form will have the effect of preventing that student's access to Moodle, but will keep their enrollments in the Moodle courses. While a student is suspended, their data will not be synced with Moodle.
